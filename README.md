@@ -100,5 +100,5 @@ docs/          Images du README et guide de démarrage
 ## Auteur
 
 **Otman AMAL** · 
-Master d'Excellence en Systèmes d'Information et Intelligence Artificielle
-Email: [otman.amal01@gmail.com](mailto:otman.amal01@gmail.com)
+Master d'Excellence en Systèmes d'Information et Intelligence Artificielle.   
+[otman.amal01@gmail.com](mailto:otman.amal01@gmail.com)
